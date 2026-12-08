@@ -1,2 +1,2 @@
-# Libiraray Management Sytem
+# Library Management System
 Built a Simple LMS in Python
